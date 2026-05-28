@@ -1,0 +1,38 @@
+# Global Development & Socio-Economic Risk Segmentation Analysis
+# Requirements File
+#
+# Install:  pip install -r requirements.txt
+# Run:      python generate_data.py
+#           python analysis_pipeline.py
+#           streamlit run streamlit_dashboard.py
+#
+# NOTE: If you are using Anaconda, use the conda install commands
+# below instead of pip to avoid binary compatibility issues:
+#
+#   conda install numpy=1.26.4 pandas=2.2.3 scipy matplotlib seaborn scikit-learn
+#   pip install plotly streamlit sqlalchemy
+#
+# numpy 1.26.4 is used because Anaconda ships many packages
+# (pyarrow, pandas, numba, gensim) compiled against NumPy 1.x.
+# Using numpy>=2 crashes those compiled extensions.
+# The opencv warning ("numpy>=2 required") is just a WARNING,
+# not an error - opencv will still work fine with 1.26.4.
+
+# Core data manipulation
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+
+# Visualization
+matplotlib==3.9.4
+seaborn==0.13.2
+plotly==6.7.0
+
+# Dashboard
+streamlit==1.57.0
+
+# Database ORM (optional - project uses built-in sqlite3)
+SQLAlchemy==2.0.50
+
+# Machine learning utilities
+scikit-learn==1.5.2

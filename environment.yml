@@ -1,0 +1,27 @@
+# Anaconda environment file for the project
+# Usage:
+#   conda env create -f environment.yml
+#   conda activate socio_risk_env
+#   python generate_data.py
+#   python analysis_pipeline.py
+#   streamlit run streamlit_dashboard.py
+
+name: socio_risk_env
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.2.3
+  - scipy=1.13.1
+  - matplotlib=3.9.4
+  - seaborn=0.13.2
+  - scikit-learn=1.5.2
+  - sqlalchemy=2.0.50
+  - pip
+  - pip:
+    - plotly==6.7.0
+    - streamlit==1.57.0
